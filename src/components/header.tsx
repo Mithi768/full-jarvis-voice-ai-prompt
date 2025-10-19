@@ -13,7 +13,7 @@ const menuItems = [
   { name: "AI Capabilities", href: "#ai-capabilities" },
   { name: "Integrations", href: "#integrations" },
   { name: "Pricing", href: "#pricing" },
-  { name: "About", href: "#about" },
+  { name: "Launch Agent", href: "/agent" },
 ];
 
 export const HeroHeader = () => {
