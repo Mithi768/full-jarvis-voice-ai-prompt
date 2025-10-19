@@ -120,6 +120,19 @@
   body {
     @apply bg-background text-foreground;
   }
+  
+  @keyframes infinite-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+  
+  .animate-infinite-scroll {
+    animation: infinite-scroll var(--duration) linear infinite;
+  }
 }
 
 * {
